@@ -1,29 +1,45 @@
 <!DOCTYPE html>
 <html>
+<head>
 <style>
-    table, th, td{
-        border:1px solid black;
+    table, th, td {
+        border: 1px solid black;
+        border-collapse: collapse;
+        text-align: center;
+        padding: 8px;
+    }
+    h1 {
+        text-align: center;
+        color: darkblue;
     }
 </style>
+</head>
 <body style="background-color:powderblue;">
+
+<h1>Student Timetable</h1>
+
 <table>
+  <!-- Heading Row -->
   <tr>
-    <td>Days</td>
-    <td>Hour-1</td>
-     <td>Hour-2</td>
-      <td>Hour-3</td>
-       <td>Hour-4</td>
-        <td>Hour-5</td>
-         <td>Hour-6</td>
+    <th rowspan="2">Days</th>
+    <th colspan="5">Subjects</th>
+  </tr>
+  <tr>
+    <th>Hour-1</th>
+    <th>Hour-2</th>
+    <th>Hour-3</th>
+    <th>Hour-4</th>
+    <th>Hour-5</th>
   </tr>
   
-  <tr><td>Monday</td><td>Telugu</td><td>Hindi<td>English</td><td>Maths</td><td>Science</td><td>Social</td></tr>
-  <tr><td>Tuesday</td><td>Telugu</td><td>Hindi<td>English</td><td>Maths</td><td>Science</td><td>Social</td></tr>
-  <tr><td>Wednesday</td><td>Telugu</td><td>Hindi<td>English</td><td>Maths</td><td>Science</td><td>Social</td></tr>
-  <tr><td>Thursday</td><td>Telugu</td><td>Hindi<td>English</td><td>Maths</td><td>Science</td><td>Social</td></tr>
-  <tr><td>Friday</td><td>Telugu</td><td>Hindi<td>English</td><td>Maths</td><td>Science</td><td>Social</td></tr>
-  <tr><td>Saturday</td><td>Telugu</td><td>Hindi<td>English</td><td>Maths</td><td>Science</td><td>Social</td>></tr>
+  <tr><td>Monday</td><td>FEDF</td><td>AIML</td><td>OOPS</td><td>DAA</td><td>DBMS</td></tr>
+  <tr><td>Tuesday</td><td>FEDF</td><td>AIML</td><td>OOPS</td><td>DAA</td><td>DBMS</td></tr>
+  <tr><td>Wednesday</td><td>FEDF</td><td>AIML</td><td>OOPS</td><td>DAA</td><td>DBMS</td></tr>
+  <tr><td>Thursday</td><td>FEDF</td><td>AIML</td><td>OOPS</td><td>DAA</td><td>DBMS</td></tr>
+  <tr><td>Friday</td><td>FEDF</td><td>AIML</td><td>OOPS</td><td>DAA</td><td>DBMS</td></tr>
+  <tr><td>Saturday</td><td>FEDF</td><td>AIML</td><td>OOPS</td><td>DAA</td><td>DBMS</td></tr>
   
 </table>
+
 </body>
 </html>
